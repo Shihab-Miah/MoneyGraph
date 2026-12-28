@@ -18,3 +18,8 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
+
+# Signing keys & secrets (never commit future keystores)
+*.jks
+*.keystore
+keystore.properties
